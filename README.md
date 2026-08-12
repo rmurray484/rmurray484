@@ -23,6 +23,9 @@ Reproducible software archaeology on a real Z80 machine (RC2014 Zed Pro II):
   experiment on the real machine.
 
 → Main repository: [**zorton-utilities**](https://github.com/rmurray484/zorton-utilities)
+→ Case studies (in French): [bugs found, proved and fixed on real hardware](https://github.com/rmurray484/zorton-utilities/tree/main/docs/etudes-de-cas)
+→ Games: [**cpm-jeux**](https://github.com/rmurray484/cpm-jeux) — Zudoku, a French-language
+sudoku with proven-unique puzzles (MIT), running on the real machine
 
 ### Verified upstream contributions (co-authored with Claude)
 
